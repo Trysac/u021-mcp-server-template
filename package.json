@@ -21,6 +21,9 @@
       "import": "./dist/index.js"
     }
   },
+  "bin": {
+    "mcp-server-template": "dist/bin.js"
+  },
   "files": [
     "dist"
   ],

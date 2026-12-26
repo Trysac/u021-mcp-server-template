@@ -35,6 +35,16 @@ const handle = await startHttp(
 console.log(`listening on ${handle.host}:${handle.port}`);
 ```
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js                       # MCP server over stdio
+MCP_TOKENS=change-me node dist/bin.js --http --port 3000
+```
+
 ## API
 
 | Export | Signature | Description |
